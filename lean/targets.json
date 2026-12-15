@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-054926-2FF6-ConcentrationOfTheCoreOfMinimalRigidGraphs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "6e4238bda4c493e46768e11d347135f4016f30e10c243a1ca9f7ad3a39a265fe",
+      "source": {
+        "revision": "95b900f004dcc2a7ad599a1f0f27c8fc08917157",
+        "path": "README.md",
+        "sha256": "54bb39d75fa59d941e78ac4f60c060d250dd63c0eb06008cc30ec6d7dff81ad1",
+        "authors": [
+          "Motty Gruda",
+          "Yuval Peled"
+        ],
+        "locator": "p. 15, Theorem 5.1(2)",
+        "prior_credit": "Gruda and Peled prove the estimate in their enumeration paper."
+      },
+      "reading": {
+        "en": {
+          "statement": "There exists $\\alpha\\in(0,1)$ such that for every $\\varepsilon>0$ there exists $c>0$ with $\\Pr(\\lvert |V(C)|-\\alpha n\\rvert>\\varepsilon n)\\le e^{-cn}$ for all sufficiently large $n$.",
+          "title": "Core concentration in minimally rigid graphs",
+          "value": "Linear deviations in the core order have exponentially small probability."
+        },
+        "zh": {
+          "statement": "存在 $\\alpha\\in(0,1)$，使每个 $\\varepsilon>0$ 都有 $c>0$，对充分大的 $n$ 有 $\\Pr(\\lvert |V(C)|-\\alpha n\\rvert>\\varepsilon n)\\le e^{-cn}$。",
+          "title": "极小刚性图的核心大小集中性",
+          "value": "核心大小发生线性偏差的概率指数衰减。"
+        }
+      }
+    }
+  }
 }
