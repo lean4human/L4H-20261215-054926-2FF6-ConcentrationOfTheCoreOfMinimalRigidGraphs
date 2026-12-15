@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Empty cores have size zero and are included in the deviation event when the tolerance is below the limiting proportion.",
+      "clause": "corerigid",
+      "conclusion": "The number of graphs whose core size deviates by more than the given fraction is at most the exponential factor times the sample count.",
+      "definitions": "The core vertex set collects vertices in induced subgraphs of minimum degree d plus one, and their union is again such a subgraph.",
+      "dependencies": "Theorem 5.1(2) is the restatement of Gruda and Peled Corollary 1.4.",
+      "hypotheses": "Uniform sampling is on the nonempty labelled minimally rigid class and the limiting proportion lies strictly between zero and one.",
+      "nonvacuity": "Simplex extensions give members of the sample class for arbitrarily large orders, with arbitrary-order mantle removal.",
+      "quantifiers": "There is one limiting proportion for each fixed dimension. Every strictly positive deviation tolerance is then allowed its own exponential rate and threshold.",
+      "scope_and_credit": "The result is credited to Gruda and Peled for the concentration assertion in the cited fixed edition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "869de0b7f6afb77b29c229177a3247c1ef257db3125a36473fe274c2fa8beef9",
+  "repository": "lean4human/L4H-20261215-054926-2FF6-ConcentrationOfTheCoreOfMinimalRigidGraphs",
+  "reviewer_operation": "site-review-dNgf_Hm-DtRoabtG7RPu7rKz_eCP5ey1nojWUzOYgLM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "There is one limiting proportion for each fixed dimension. Every strictly positive deviation tolerance is then allowed its own exponential rate and threshold. The number of graphs whose core size deviates by more than the given fraction is at most the exponential factor times the sample count. Theorem 5.1(2) is the restatement of Gruda and Peled Corollary 1.4. The result is credited to Gruda and Peled for the concentration assertion in the cited fixed edition.",
+  "source_digest": "54bb39d75fa59d941e78ac4f60c060d250dd63c0eb06008cc30ec6d7dff81ad1",
+  "target_id": "proposition"
+}

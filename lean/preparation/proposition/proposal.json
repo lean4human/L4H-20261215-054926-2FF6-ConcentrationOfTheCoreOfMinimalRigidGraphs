@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "2. There exists a constantαd∈ (0, 1) such that, for everyε> 0, there exists a constant\ncε > 0 for which the following holds: if G is a uniformly random minimally d-rigid\ngraph on [n], then the probability that the size of its (d + 1)-core deviates from αdn\nby more than εn is at most e−cεn for all sufficiently large n.",
+      "id": "corerigid",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ d : ℕ, 2 ≤ d → ∃ α : ℝ, 0 < α ∧ α < 1 ∧ ∀ ε : ℝ, 0 < ε →\n    ∃ c : ℝ, 0 < c ∧ ∃ N : ℕ, ∀ n ≥ N, (minRigidGraphs d n).Nonempty ∧\n      (({G ∈ minRigidGraphs d n | ε*n < |((coreVertices d G).ncard : ℝ) - α*n|} :\n        Set _).ncard : ℝ) ≤ Real.exp (-c*n) * (minRigidGraphs d n).ncard",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-95b900f004dcc2a7ad599a1f0f27c8fc08917157",
+  "reading": {
+    "en": {
+      "contribution": "Linear deviations in the core order have exponentially small probability.",
+      "credit": "Gruda and Peled prove the estimate in their enumeration paper.",
+      "motivation": "Linear deviations in the core order have exponentially small probability.",
+      "statement": "There exists $\\alpha\\in(0,1)$ such that for every $\\varepsilon>0$ there exists $c>0$ with $\\Pr(\\lvert |V(C)|-\\alpha n\\rvert>\\varepsilon n)\\le e^{-cn}$ for all sufficiently large $n$.",
+      "title": "Core concentration in minimally rigid graphs"
+    },
+    "zh": {
+      "contribution": "核心大小发生线性偏差的概率指数衰减。",
+      "credit": "Gruda 和 Peled 在计数论文中证明了该估计。",
+      "motivation": "核心大小发生线性偏差的概率指数衰减。",
+      "statement": "存在 $\\alpha\\in(0,1)$，使每个 $\\varepsilon>0$ 都有 $c>0$，对充分大的 $n$ 有 $\\Pr(\\lvert |V(C)|-\\alpha n\\rvert>\\varepsilon n)\\le e^{-cn}$。",
+      "title": "极小刚性图的核心大小集中性"
+    }
+  },
+  "repository": "lean4human/L4H-20261215-054926-2FF6-ConcentrationOfTheCoreOfMinimalRigidGraphs",
+  "review_scope": {
+    "boundary_cases": "The order threshold is allowed to depend on fixed parameters.",
+    "correspondence": {
+      "conclusion": "There exists $\\alpha\\in(0,1)$ such that for every $\\varepsilon>0$ there exists $c>0$ with $\\Pr(\\lvert |V(C)|-\\alpha n\\rvert>\\varepsilon n)\\le e^{-cn}$ for all sufficiently large $n$.",
+      "correspondence": "The union of all qualifying vertex subsets still qualifies because neighbors persist under taking unions. Multiplying by the class size gives the finite uniform bound.",
+      "definitions": "Fix $d\\ge2$. Choose uniformly among labelled simple graphs on $n$ vertices with $dn-\\binom{d+1}2$ edges and full generic rigidity row rank. Let $C$ be the largest induced subgraph of minimum degree at least $d+1$, possibly empty.",
+      "hypotheses": "Fix $d\\ge2$. Choose uniformly among labelled simple graphs on $n$ vertices with $dn-\\binom{d+1}2$ edges and full generic rigidity row rank. Let $C$ be the largest induced subgraph of minimum degree at least $d+1$, possibly empty.",
+      "reviewer": "site-review-dNgf_Hm-DtRoabtG7RPu7rKz_eCP5ey1nojWUzOYgLM",
+      "scope": "p. 15, Theorem 5.1(2)",
+      "source_statement": "2. There exists a constantαd∈ (0, 1) such that, for everyε> 0, there exists a constant\ncε > 0 for which the following holds: if G is a uniformly random minimally d-rigid\ngraph on [n], then the probability that the size of its (d + 1)-core deviates from αdn\nby more than εn is at most e−cεn for all sufficiently large n."
+    },
+    "dependencies": "Real matrix rank, labelled graphs, finite cardinalities and real asymptotics.",
+    "domains": "Finite simple graphs in fixed dimension at least two.",
+    "nonvacuity": "A simplex followed by successive extensions with d independent incident constraints gives minimally rigid examples of arbitrary large orders.",
+    "preparer": "site-publication-95b900f004dcc2a7ad599a1f0f27c8fc08917157",
+    "reviewer": "site-review-dNgf_Hm-DtRoabtG7RPu7rKz_eCP5ey1nojWUzOYgLM",
+    "source_sha256": "54bb39d75fa59d941e78ac4f60c060d250dd63c0eb06008cc30ec6d7dff81ad1",
+    "target_digest": "6e4238bda4c493e46768e11d347135f4016f30e10c243a1ca9f7ad3a39a265fe"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Motty Gruda",
+      "Yuval Peled"
+    ],
+    "locator": "p. 15, Theorem 5.1(2)",
+    "path": "README.md",
+    "prior_credit": "Gruda and Peled prove the estimate in their enumeration paper.",
+    "revision": "95b900f004dcc2a7ad599a1f0f27c8fc08917157",
+    "sha256": "54bb39d75fa59d941e78ac4f60c060d250dd63c0eb06008cc30ec6d7dff81ad1"
+  },
+  "source_digest": "54bb39d75fa59d941e78ac4f60c060d250dd63c0eb06008cc30ec6d7dff81ad1",
+  "sources": {
+    "README.md": {
+      "sha256": "54bb39d75fa59d941e78ac4f60c060d250dd63c0eb06008cc30ec6d7dff81ad1"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef rigidityMatrix {n d : ℕ} (G : SimpleGraph (Fin n)) (p : Fin n → Fin d → ℝ) :\n    Matrix {e : Fin n × Fin n // e.1 < e.2 ∧ G.Adj e.1 e.2} (Fin n × Fin d) ℝ :=\n  fun e z =>\n    if z.1 = e.val.1 then p e.val.1 z.2 - p e.val.2 z.2\n    else if z.1 = e.val.2 then p e.val.2 z.2 - p e.val.1 z.2\n    else 0\n\ndef rankRigid {n d : ℕ} (G : SimpleGraph (Fin n)) (p : Fin n → Fin d → ℝ) : Prop :=\n  (rigidityMatrix G p).rank = d * n - Nat.choose (d + 1) 2\n\ndef completesClique {n : ℕ} (d : ℕ) (G H : SimpleGraph (Fin n)) : Prop :=\n  ∃ x y, x ≠ y ∧ ¬ G.Adj x y ∧\n    (∀ v w, H.Adj v w ↔ G.Adj v w ∨ (v = x ∧ w = y) ∨ (v = y ∧ w = x)) ∧\n    ∃ S : Finset (Fin n), S.card = d + 2 ∧ x ∈ S ∧ y ∈ S ∧\n      ∀ v ∈ S, ∀ w ∈ S, v ≠ w → H.Adj v w\n\ndef minRigidGraphs (d n : ℕ) : Set (SimpleGraph (Fin n)) :=\n  {G | G.edgeSet.ncard = d * n - Nat.choose (d + 1) 2 ∧\n    ∀ p : Fin n → Fin d → ℝ,\n      AlgebraicIndependent ℚ (fun z : Fin n × Fin d => p z.1 z.2) → rankRigid G p}\n\ndef coreVertices {n : ℕ} (d : ℕ) (G : SimpleGraph (Fin n)) : Set (Fin n) :=\n  {v | ∃ S : Set (Fin n), v ∈ S ∧ ∀ u ∈ S, d+1 ≤ (G.neighborSet u ∩ S).ncard}\n\ndef highDegree {n : ℕ} (d : ℕ) (G : SimpleGraph (Fin n)) :=\n  ∀ u, d+1 ≤ (G.neighborSet u).ncard\n\ndef wishpool_target_prop : Prop :=\n  ∀ d : ℕ, 2 ≤ d → ∃ α : ℝ, 0 < α ∧ α < 1 ∧ ∀ ε : ℝ, 0 < ε →\n    ∃ c : ℝ, 0 < c ∧ ∃ N : ℕ, ∀ n ≥ N, (minRigidGraphs d n).Nonempty ∧\n      (({G ∈ minRigidGraphs d n | ε*n < |((coreVertices d G).ncard : ℝ) - α*n|} :\n        Set _).ncard : ℝ) ≤ Real.exp (-c*n) * (minRigidGraphs d n).ncard",
+    "state": "preparing",
+    "target_digest": "6e4238bda4c493e46768e11d347135f4016f30e10c243a1ca9f7ad3a39a265fe"
+  },
+  "target_id": "proposition"
+}
